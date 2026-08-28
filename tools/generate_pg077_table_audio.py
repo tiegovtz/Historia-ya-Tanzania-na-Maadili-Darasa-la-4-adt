@@ -55,7 +55,7 @@ async def main() -> int:
 
     for text_id, speech in ITEMS:
         texts[text_id] = speech
-        audios[text_id] = f"{text_id}_rehema_column.mp3"
+        audios[text_id] = f"{text_id}_rehema_column_v2.mp3"
 
     with tempfile.TemporaryDirectory(prefix="adt-pg077-table-") as directory:
         staged = Path(directory)

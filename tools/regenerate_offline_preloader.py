@@ -21,6 +21,9 @@ def main() -> None:
     for key in (
         "./assets/activity-layout-fixes.css",
         "./assets/activity-layout-fixes.js",
+        "./assets/remove-decorative-page-navigation.js",
+        "./assets/toc-links.js",
+        "./assets/page-end-announcer.js",
     ):
         if (root / key.removeprefix("./")).exists():
             inline.setdefault(key, "")

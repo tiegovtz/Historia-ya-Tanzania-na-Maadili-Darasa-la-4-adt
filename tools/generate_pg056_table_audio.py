@@ -15,6 +15,7 @@ COLUMNS = (
     ("Zama za Mawe za Kati", ("pg056_n0030", "pg056_n0032", "pg056_n0035", "pg056_n0038")),
     ("Zama za Mawe za Mwisho", ("pg056_n0042", "pg056_n0044", "pg056_n0046", "pg056_n0049")),
 )
+TABLE_PRELUDE_IDS = ("pg056_n0002", "pg056_n0004")
 
 
 def valid(path: Path) -> bool:
@@ -32,6 +33,17 @@ async def main() -> int:
     audios = json.loads((i18n / "audios.json").read_text(encoding="utf-8"))
     original_audios = dict(audios)
     items = []
+    for text_id in TABLE_PRELUDE_IDS:
+        for key in (text_id, f"{text_id}_easy_read"):
+            if key in audios and key in texts:
+                audios[key] = f"{key}_rehema_table_v2.mp3"
+                items.append((key, f"Jedwali la 1. {texts[key]}"))
+    for heading, _ in COLUMNS:
+        header_id = next(text_id for text_id, value in texts.items() if value == heading)
+        for key in (header_id, f"{header_id}_easy_read"):
+            if key in audios and key in texts:
+                audios[key] = f"{key}_rehema_table_v2.mp3"
+                items.append((key, f"Jedwali la 1. Safu ya {heading}."))
     for row in range(4):
         for heading, cells in COLUMNS:
             text_id = cells[row]
@@ -39,8 +51,8 @@ async def main() -> int:
                 if key in audios and key in texts:
                     # A distinct filename prevents an already-open reader from
                     # serving the previous MP3 from its browser cache.
-                    audios[key] = f"{key}_rehema_table.mp3"
-                    items.append((key, f"{heading}. {texts[key]}"))
+                    audios[key] = f"{key}_rehema_table_v2.mp3"
+                    items.append((key, f"Jedwali la 1. Safu ya {heading}. {texts[key]}"))
     async with asyncio.timeout(180):
         with tempfile.TemporaryDirectory(prefix="adt-pg056-table-") as directory:
             staged = Path(directory)
@@ -64,8 +76,10 @@ async def main() -> int:
             for text_id, _ in items:
                 (staged / audios[text_id]).replace(i18n / "audio" / audios[text_id])
     for text_id, _ in items:
-        old_filename = original_audios.get(text_id)
-        if old_filename and old_filename != audios[text_id]:
+        old_filename = original_audios.get(text_id, "").split("?", 1)[0]
+        if old_filename and old_filename != audios[text_id] and old_filename not in {
+            value.split("?", 1)[0] for value in audios.values()
+        }:
             (i18n / "audio" / old_filename).unlink(missing_ok=True)
     (i18n / "audios.json").write_text(
         json.dumps(audios, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
