@@ -65,6 +65,16 @@
       observeNarrationAudio(this);
       setPlaybackState("read-aloud", "starting");
       narrationActivationUntil = now() + 2000;
+      var playback = nativePlay.apply(this, arguments);
+      // The reader marks TTS active only after play() resolves. Slow downloads
+      // must not let its competing-media effect pause a signer already playing.
+      if (playback && typeof playback.then === "function") {
+        return playback.then(function (result) {
+          narrationActivationUntil = now() + 2000;
+          return result;
+        });
+      }
+      return playback;
     }
     return nativePlay.apply(this, arguments);
   };

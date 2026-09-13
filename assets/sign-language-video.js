@@ -36,6 +36,19 @@
       if (!player.isConnected) return;
       var rect = player.getBoundingClientRect();
       var size = viewportSize();
+      // Keep both independent sets of controls reachable when TTS is enabled.
+      var toolbar = document.querySelector(
+        '[role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"], ' +
+        '[role="group"][aria-label="Read aloud controls"]'
+      );
+      if (toolbar) {
+        var controls = toolbar.getBoundingClientRect();
+        if (rect.right > controls.left && rect.left < controls.right &&
+            rect.bottom > controls.top - 14 && rect.top < controls.bottom) {
+          movePlayer(player, rect.left, controls.top - rect.height - 14);
+          return;
+        }
+      }
       var fullyVisible = rect.left >= size.left && rect.top >= size.top &&
         rect.right <= size.left + size.width && rect.bottom <= size.top + size.height;
       if (!fullyVisible) movePlayer(player, rect.left, rect.top);
@@ -104,6 +117,7 @@
         return child.getAttribute && child.getAttribute("role") === "button";
       });
       if (handle) enhanceHandle(handle, player);
+      keepPlayerOnScreen(player);
     });
   }
   function scheduleInstall() {
