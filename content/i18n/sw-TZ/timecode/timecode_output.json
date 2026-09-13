@@ -1,1 +1,450 @@
-{}
+{
+  "cover_front_n0001": {
+    "timecodes": [
+      null,
+      {
+        "word_timestamps": [
+          {
+            "text": "Historia",
+            "start": 0.168416,
+            "end": 0.642082
+          },
+          {
+            "text": "ya",
+            "start": 0.734208,
+            "end": 0.826333
+          },
+          {
+            "text": "Tanzania",
+            "start": 0.852625,
+            "end": 1.44475
+          },
+          {
+            "text": "na",
+            "start": 1.471041,
+            "end": 1.549999
+          },
+          {
+            "text": "Maadili",
+            "start": 1.576333,
+            "end": 2.181583
+          },
+          {
+            "text": "Kitabu",
+            "start": 3.171041,
+            "end": 3.526291
+          },
+          {
+            "text": "cha",
+            "start": 3.631583,
+            "end": 3.776333
+          },
+          {
+            "text": "Mwanafunzi",
+            "start": 3.802625,
+            "end": 4.60525
+          },
+          {
+            "text": "Darasa",
+            "start": 5.592125,
+            "end": 6.0
+          },
+          {
+            "text": "la",
+            "start": 6.092125,
+            "end": 6.25
+          },
+          {
+            "text": "Nne",
+            "start": 6.276333,
+            "end": 6.631583
+          },
+          {
+            "text": "Taasisi",
+            "start": 7.657875,
+            "end": 8.10525
+          },
+          {
+            "text": "ya",
+            "start": 8.210541,
+            "end": 8.302666
+          },
+          {
+            "text": "Elimu",
+            "start": 8.328958,
+            "end": 8.697374
+          },
+          {
+            "text": "Tanzania",
+            "start": 8.736833,
+            "end": 9.499999
+          },
+          {
+            "text": "Picha",
+            "start": 10.486833,
+            "end": 10.631583
+          },
+          {
+            "text": "ya",
+            "start": 10.723666,
+            "end": 10.815791
+          },
+          {
+            "text": "jalada",
+            "start": 10.842125,
+            "end": 11.2895
+          },
+          {
+            "text": "inaonesha",
+            "start": 11.315791,
+            "end": 11.921041
+          },
+          {
+            "text": "watu",
+            "start": 11.947375,
+            "end": 12.197375
+          },
+          {
+            "text": "wakiyeyusha",
+            "start": 12.236833,
+            "end": 12.907874
+          },
+          {
+            "text": "chuma",
+            "start": 12.947375,
+            "end": 13.236833
+          },
+          {
+            "text": "katika",
+            "start": 13.276333,
+            "end": 13.671083
+          },
+          {
+            "text": "tanuru",
+            "start": 13.710541,
+            "end": 14.157916
+          },
+          {
+            "text": "la",
+            "start": 14.184208,
+            "end": 14.302624
+          },
+          {
+            "text": "jadi",
+            "start": 14.328958,
+            "end": 14.763166
+          },
+          {
+            "text": "Mali",
+            "start": 15.736833,
+            "end": 15.881583
+          },
+          {
+            "text": "ya",
+            "start": 16.0,
+            "end": 16.065791
+          },
+          {
+            "text": "Serikali",
+            "start": 16.092125,
+            "end": 16.697375
+          },
+          {
+            "text": "ya",
+            "start": 16.723666,
+            "end": 16.789457
+          },
+          {
+            "text": "Jamhuri",
+            "start": 16.815791,
+            "end": 17.302624
+          },
+          {
+            "text": "ya",
+            "start": 17.328958,
+            "end": 17.394749
+          },
+          {
+            "text": "Muungano",
+            "start": 17.421041,
+            "end": 17.894707
+          },
+          {
+            "text": "wa",
+            "start": 17.921041,
+            "end": 17.999999
+          },
+          {
+            "text": "Tanzania",
+            "start": 18.039458,
+            "end": 18.763124
+          },
+          {
+            "text": "Hakiuzwi",
+            "start": 19.75,
+            "end": 20.447375
+          }
+        ]
+      }
+    ]
+  },
+  "cover_back_n0001": {
+    "timecodes": [
+      null,
+      {
+        "word_timestamps": [
+          {
+            "text": "Vitabu",
+            "start": 0.168416,
+            "end": 0.536832
+          },
+          {
+            "text": "vingine",
+            "start": 0.628958,
+            "end": 1.063166
+          },
+          {
+            "text": "vya",
+            "start": 1.089458,
+            "end": 1.234208
+          },
+          {
+            "text": "Taasisi",
+            "start": 1.260541,
+            "end": 1.839499
+          },
+          {
+            "text": "ya",
+            "start": 1.865791,
+            "end": 1.944749
+          },
+          {
+            "text": "Elimu",
+            "start": 1.971041,
+            "end": 2.313166
+          },
+          {
+            "text": "Tanzania",
+            "start": 2.352625,
+            "end": 3.102625
+          },
+          {
+            "text": "Darasa",
+            "start": 4.10525,
+            "end": 4.513125
+          },
+          {
+            "text": "la",
+            "start": 4.60525,
+            "end": 4.763125
+          },
+          {
+            "text": "Nne",
+            "start": 4.789458,
+            "end": 5.144708
+          },
+          {
+            "text": "Hisabati",
+            "start": 6.157875,
+            "end": 6.85525
+          },
+          {
+            "text": "Sayansi",
+            "start": 7.907875,
+            "end": 8.592083
+          },
+          {
+            "text": "Jiografia",
+            "start": 9.631583,
+            "end": 10.276333
+          },
+          {
+            "text": "na",
+            "start": 10.368416,
+            "end": 10.447374
+          },
+          {
+            "text": "Mazingira",
+            "start": 10.473666,
+            "end": 11.210499
+          },
+          {
+            "text": "Kiingereza",
+            "start": 12.197375,
+            "end": 12.973708
+          },
+          {
+            "text": "Kiswahili",
+            "start": 14.039458,
+            "end": 14.710499
+          },
+          {
+            "text": "Sanaa",
+            "start": 15.736833,
+            "end": 16.118416
+          },
+          {
+            "text": "na",
+            "start": 16.210541,
+            "end": 16.302666
+          },
+          {
+            "text": "Michezo",
+            "start": 16.328958,
+            "end": 17.026333
+          },
+          {
+            "text": "Kifaransa",
+            "start": 18.013166,
+            "end": 18.749999
+          },
+          {
+            "text": "Kichina",
+            "start": 19.815791,
+            "end": 20.355249
+          },
+          {
+            "text": "Kiarabu",
+            "start": 21.407875,
+            "end": 22.026291
+          },
+          {
+            "text": "Namba",
+            "start": 23.10525,
+            "end": 23.289458
+          },
+          {
+            "text": "ya",
+            "start": 23.407875,
+            "end": 23.513125
+          },
+          {
+            "text": "kitabu",
+            "start": 23.539458,
+            "end": 24.039458
+          },
+          {
+            "text": "ni",
+            "start": 24.065791,
+            "end": 24.184207
+          },
+          {
+            "text": "tisa",
+            "start": 24.223666,
+            "end": 24.618416
+          },
+          {
+            "text": "saba",
+            "start": 24.710541,
+            "end": 25.184207
+          },
+          {
+            "text": "nane",
+            "start": 25.315791,
+            "end": 25.710541
+          },
+          {
+            "text": "tisa",
+            "start": 25.842125,
+            "end": 26.236875
+          },
+          {
+            "text": "tisa",
+            "start": 26.39475,
+            "end": 26.763166
+          },
+          {
+            "text": "moja",
+            "start": 26.881583,
+            "end": 27.315791
+          },
+          {
+            "text": "mbili",
+            "start": 27.434208,
+            "end": 27.789458
+          },
+          {
+            "text": "saba",
+            "start": 27.881583,
+            "end": 28.368416
+          },
+          {
+            "text": "tano",
+            "start": 28.5,
+            "end": 28.89475
+          },
+          {
+            "text": "tatu",
+            "start": 29.013166,
+            "end": 29.421041
+          },
+          {
+            "text": "saba",
+            "start": 29.513166,
+            "end": 29.973707
+          },
+          {
+            "text": "saba",
+            "start": 30.078958,
+            "end": 30.552624
+          },
+          {
+            "text": "nane",
+            "start": 30.684208,
+            "end": 31.092083
+          },
+          {
+            "text": "Mali",
+            "start": 32.10525,
+            "end": 32.25
+          },
+          {
+            "text": "ya",
+            "start": 32.368416,
+            "end": 32.434207
+          },
+          {
+            "text": "Serikali",
+            "start": 32.460541,
+            "end": 33.065791
+          },
+          {
+            "text": "ya",
+            "start": 33.092125,
+            "end": 33.157916
+          },
+          {
+            "text": "Jamhuri",
+            "start": 33.184208,
+            "end": 33.671041
+          },
+          {
+            "text": "ya",
+            "start": 33.697375,
+            "end": 33.763166
+          },
+          {
+            "text": "Muungano",
+            "start": 33.789458,
+            "end": 34.263124
+          },
+          {
+            "text": "wa",
+            "start": 34.289458,
+            "end": 34.368416
+          },
+          {
+            "text": "Tanzania",
+            "start": 34.407875,
+            "end": 35.131541
+          },
+          {
+            "text": "Hakiuzwi",
+            "start": 36.118416,
+            "end": 36.815791
+          }
+        ]
+      }
+    ]
+  }
+}
