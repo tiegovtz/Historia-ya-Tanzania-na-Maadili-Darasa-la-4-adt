@@ -11,3 +11,14 @@ __pycache__/
 *.tmp
 *.bak
 ._*
+
+# Generated files are not part of an exported textbook.
+__MACOSX/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+/_site/
+*.temp
+*.swp
+*.swo
+*~

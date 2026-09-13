@@ -193,6 +193,12 @@
       <file href="pg166_sec001.html"/>
       <file href="pg167_sec001.html"/>
       <file href="pg168_sec001.html"/>
+          <file href="assets/reader-mobile.css"/>
+      <file href="assets/mobile-sheet-drag.css"/>
+      <file href="assets/mobile-sheet-drag.js"/>
+      <file href="assets/base.bundle.local.js"/>
+      <file href="assets/offline-preloader.js"/>
+      <file href="assets/config.json"/>
     </resource>
   </resources>
 
