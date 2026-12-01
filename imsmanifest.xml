@@ -307,7 +307,6 @@
       <file href="content/i18n/sw-TZ/video/sl_pg093_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg094_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg095_sec001.mp4" />
-      <file href="content/i18n/sw-TZ/video/sl_pg096_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg097_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg098_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg099_sec001.mp4" />
@@ -350,11 +349,8 @@
       <file href="content/i18n/sw-TZ/video/sl_pg136_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg137_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg138_sec001.mp4" />
-      <file href="content/i18n/sw-TZ/video/sl_pg139_sec001.mp4" />
-      <file href="content/i18n/sw-TZ/video/sl_pg140_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg141_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg142_sec001.mp4" />
-      <file href="content/i18n/sw-TZ/video/sl_pg143_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg144_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg145_sec001.mp4" />
       <file href="content/i18n/sw-TZ/video/sl_pg146_sec001.mp4" />
@@ -387,6 +383,10 @@
       <file href="pg001_sec001.html" />
       <file href="content/i18n/sw-TZ/audio/cover_front_rehema.mp3" />
       <file href="content/i18n/sw-TZ/audio/cover_back_rehema.mp3" />
+      <file href="content/i18n/sw-TZ/video/page_140.mp4" />
+      <file href="content/i18n/sw-TZ/video/page_141.mp4" />
+      <file href="content/i18n/sw-TZ/video/page_144.mp4" />
+      <file href="content/i18n/sw-TZ/video/page_97.mp4" />
 </resource>
   </resources>
 
